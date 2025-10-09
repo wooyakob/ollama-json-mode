@@ -1,0 +1,18 @@
+{
+  "pets": [
+    {
+      "name": "Couscous",
+      "animal": "Llama",
+      "age": 5,
+      "color": "Grey",
+      "favorite_toy": "Olive tree"
+    },
+    {
+      "name": "Loki",
+      "animal": "Llama",
+      "age": 2,
+      "color": "Black",
+      "favorite_toy": "Tennis balls"
+    }
+  ]
+}
