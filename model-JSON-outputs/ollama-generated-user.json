@@ -1,0 +1,22 @@
+{
+  "name": "Sarah Chen",
+  "username": "sarahchen",
+  "email": "sarah.chen@innovatetech.com",
+  "address": {
+    "street": "123 Main St",
+    "suite": "",
+    "city": "San Francisco",
+    "zipcode": "94105",
+    "geo": {
+      "lat": "",
+      "lng": ""
+    }
+  },
+  "phone": "+1-415-1234567",
+  "website": "https://www.innovatetech.com",
+  "company": {
+    "name": "InnovateTech",
+    "catchPhrase": "Building tomorrow's solutions today",
+    "bs": "AI-driven automation"
+  }
+}

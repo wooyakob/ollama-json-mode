@@ -1,0 +1,23 @@
+{
+  "name": "Marcus Rodriguez",
+  "username": "marcusrodriguez",
+  "email": "mrodriguez@creativeminds.com",
+  "address": {
+    "street": "1234 Congress Ave",
+    "suite": "Apt 101",
+    "city": "Austin",
+    "zipcode": "78701",
+    "geo": {
+      "lat": "30.2672",
+      "lng": "-97.7431"
+    }
+  },
+  "phone": "+1-512-123-4567",
+  "website": "marcusrodriguez.com",
+  "company": {
+    "name": "CreativeMinds",
+    "catchPhrase": "Design that speaks volumes",
+    "bs": "Brand-focused visual storytelling"
+  },
+  "id": 11
+}
